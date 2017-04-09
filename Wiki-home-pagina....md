@@ -39,3 +39,15 @@ Op regel 1️⃣2️⃣ print men de dieren uit die zich in de array bevinden me
 * [A less traditional and more fun way of 👨‍🎓📚!](http://www.apple.com/swift/playgrounds/)
 
 * [Ya best buddy 💖](https://lldb.llvm.org)
+
+## Swift 3.0 Features in comparison with Java
+
+Feature        | Swift         | Java
+-------------  | ------------- |-------------
+Type inference | ✅            | ❎
+Easy functional programming | ✅            | ❎
+Optionals done right | ✅            | ❎
+Structs | ✅            | ❎
+C-interoperability| ✅            | ❎
+Protocols | ✅            | ❎
+Tuples | ✅            | ❎
