@@ -42,12 +42,12 @@ Op regel 1️⃣2️⃣ print men de dieren uit die zich in de array bevinden me
 
 ## Swift 3.0 Features in comparison with Java
 
-Feature        | Swift         | Java
--------------  | ------------- |-------------
-Type inference | ✅            | ❎
-Easy functional programming | ✅            | ❎
-Optionals done right | ✅            | ❎
-Structs | ✅            | ❎
-C-interoperability| ✅            | ❎
-Protocols | ✅            | ❎
-Tuples | ✅            | ❎
+Feature        			| Swift	| Java
+-------------    		| ------------- |-------------
+Type inference			| ✅	| ❎
+Easy functional programming 	| ✅	| ❎
+Optionals done right 		| ✅	| ❎
+Structs 			| ✅	| ❎
+C-interoperability		| ✅	| ❎
+Protocols 			| ✅	| ❎
+Tuples 				| ✅	| ❎
