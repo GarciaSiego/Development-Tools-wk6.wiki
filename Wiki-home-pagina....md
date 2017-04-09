@@ -25,3 +25,5 @@ for  animal in 🚜 {
 * [🍏's hardcore documentation](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/index.html#//apple_ref/doc/uid/TP40014097-CH3-ID0)
 
 * [A less traditional and more fun way of 👨‍🎓📚!](http://www.apple.com/swift/playgrounds/)
+
+* [Ya best buddy 💖](https://lldb.llvm.org)
