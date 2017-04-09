@@ -7,7 +7,7 @@ var i = 0
 print("Hey this is our \(i + 1)st wiki example page!")
 
 let 🐶 = ("doge", "awoo.")
-let 🐱 = ("cat", "nyan.")
+let 🐱 = ("cate", "nyan.")
 let 🦊 = ("fox", "Ring-ding-ding-ding-dingeringeding!")
 
 let 🚜 = [🐶, 🐱, 🦊]
