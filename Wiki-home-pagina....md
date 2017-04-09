@@ -6,11 +6,11 @@ import Cocoa
 var i = 0
 print("Hey this is our \(i + 1)st wiki example page!")
 
-var 🐶 = ("doge", "awoo.")
-var 🐱 = ("cat", "nyan.")
-var 🦊 = ("fox", "Ring-ding-ding-ding-dingeringeding!")
+let 🐶 = ("doge", "awoo.")
+let 🐱 = ("cat", "nyan.")
+let 🦊 = ("fox", "Ring-ding-ding-ding-dingeringeding!")
 
-var 🚜 = [🐶, 🐱, 🦊]
+let 🚜 = [🐶, 🐱, 🦊]
 
 for  animal in 🚜 {
     print("The \(animal.0) says \(animal.1)")
